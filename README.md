@@ -41,8 +41,12 @@ This space captures my passion for development and the projects that push the bo
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AyushSahay1902&show_icons=true&theme=tokyonight" alt="Ayush Sahay's GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushSahay1902&layout=compact&theme=tokyonight" alt="Top Languages" />
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img src="https://github-readme-stats.vercel.app/api?username=AyushSahay1902&show_icons=true&theme=tokyonight" alt="Ayush Sahay's GitHub stats" />
+  </a>
+  <a href="https://github.com/anuraghazra/github-readme-stats">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushSahay1902&layout=compact&theme=tokyonight" alt="Top Languages" />
+  </a>
 </p>
 
 ---
