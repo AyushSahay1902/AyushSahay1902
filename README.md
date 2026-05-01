@@ -5,7 +5,7 @@ This space captures my passion for development and the projects that push the bo
 
 ---
 
-## 💼 What I Do
+## 💻 What I Do
 - **Full Stack Development** — Building modern, performant apps using **Next.js**, **React**, **TypeScript**, and **Node.js**.  
 - **Cloud & DevOps** — Skilled with **Docker**, **Kubernetes**, and cloud deployment on **GCP** and **AWS**.  
 - **Database Engineering** — Experience in **PostgreSQL** and **Drizzle ORM**, optimizing queries for production-grade systems.  
@@ -14,9 +14,9 @@ This space captures my passion for development and the projects that push the bo
 ---
 ## 🚀 Featured Projects
 | Project | Description | Tech Stack |
-|----------|--------------|-------------|
+|---------|-------------|------------|
 | [IAS Guide](https://www.ias.guide/) | A smart and interactive preparation platform for IAS aspirants, featuring structured learning content and intuitive navigation. | Next.js, TypeScript, TailwindCSS, Vercel |
-| [Podcastr Version](https://jsm-podcastr-version-ay.vercel.app/) | A podcast web app inspired by modern streaming UX — featuring audio streaming, episode lists, and responsive design. | React, Next.js, CSS Modules |
+| [Podcast Version](https://jsm-podcast-version-ay.vercel.app/) | A podcast web app inspired by modern streaming UX — featuring audio streaming, episode lists, and responsive design. | React, Next.js, CSS Modules |
 | [Boom Zoom Clone](https://boom-zoom-clone.vercel.app/) | A collaborative video-call application replicating Zoom’s key features with a custom UI and real-time communication layer. | Next.js, WebRTC, TailwindCSS |
 | [OpenPose Custom Implementation](https://github.com/AyushSahay1902/openpose) | Adaptation of OpenPose for human pose estimation, experimenting with model inference and body tracking visualization. | Python, OpenCV, PyTorch |
 | [Ride Karo (Release)](https://github.com/AyushSahay1902/ride_karo/releases/tag/release) | Android-based urban mobility app with location-based ride booking and real-time tracking features. | Kotlin, Firebase, Google Maps API |
@@ -41,7 +41,8 @@ This space captures my passion for development and the projects that push the bo
 
 ## 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ayushsahay19&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=AyushSahay1902&show_icons=true&theme=tokyonight" alt="Ayush Sahay's GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushSahay1902&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 ---
@@ -53,8 +54,8 @@ This space captures my passion for development and the projects that push the bo
 
 ---
 
-## 🧭 Connect
-🌍 Portfolio: [ayushsahay19.vercel.app](https://ayushsahay19.vercel.app/)  
+## 📮 Connect
+🌐 Portfolio: [ayushsahay19.vercel.app](https://ayushsahay19.vercel.app/)  
 💼 LinkedIn: [Ayush Sahay](https://www.linkedin.com/in/ayushsahay-developer/)  
 📧 Email: [ayushsahay1902@gmail.com](mailto:ayushsahay1902@gmail.com)
 
