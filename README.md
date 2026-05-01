@@ -41,11 +41,24 @@ This space captures my passion for development and the projects that push the bo
 
 ## 📊 GitHub Stats
 <p align="center">
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=AyushSahay1902&show_icons=true&theme=tokyonight" alt="Ayush Sahay's GitHub stats" />
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AyushSahay1902&theme=tokyonight" alt="Ayush Sahay's GitHub profile details" />
   </a>
-  <a href="https://github.com/anuraghazra/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AyushSahay1902&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
+<p align="center">
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AyushSahay1902&theme=tokyonight" alt="Repositories per language" />
+  </a>
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AyushSahay1902&theme=tokyonight" alt="Most committed languages" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AyushSahay1902&theme=tokyonight" alt="GitHub stats" />
+  </a>
+  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AyushSahay1902&theme=tokyonight&utcOffset=5.5" alt="Productive time" />
   </a>
 </p>
 
