@@ -3,6 +3,10 @@
 Hi there, I'm Ayush — a builder at heart who enjoys transforming ideas into fast, scalable, and visually engaging digital experiences.  
 This space captures my passion for development and the projects that push the boundaries of what’s possible with code.  
 
+## 🎉 2026 GitHub Wrapped
+
+[![My 2026 GitHub Wrapped](https://git-wrapped.com/api/github/wrapped-card?username=AyushSahay1902&theme=0)](https://git-wrapped.com/profiles/AyushSahay1902)
+
 ---
 
 ## 💻 What I Do
